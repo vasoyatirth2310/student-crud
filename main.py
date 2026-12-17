@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
@@ -44,3 +45,24 @@ def delete_student(student_id: int):
         raise HTTPException(404, "Student not found")
     del students[student_id]
     return {"message": "Student deleted"}
+=======
+from fastapi import FastAPI
+from routes.student_routes import router
+
+
+app = FastAPI(
+    title="University Student CRUD API",
+    description="FastAPI CRUD application for university students",
+    version="1.0.0"
+)
+
+
+app.include_router(router)
+
+
+@app.get("/")
+def home():
+    return {
+        "message": "University Student CRUD API is running"
+    }
+>>>>>>> e3ddcb14d56e0719a762ff057639b6ce0bd1574d

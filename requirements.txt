@@ -1,4 +1,8 @@
 fastapi
 uvicorn
+<<<<<<< HEAD
 pytest
 httpx
+=======
+email-validator
+>>>>>>> e3ddcb14d56e0719a762ff057639b6ce0bd1574d
